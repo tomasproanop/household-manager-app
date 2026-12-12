@@ -1,6 +1,6 @@
-Household Management App (Haushaltmanagement-App)
+# Household Management App (Haushaltmanagement-App)
 
-Einführung (German)
+## Einführung (German)
 
 Die Haushaltmanagement-App ist eine moderne Webanwendung zur Organisation und Verwaltung gemeinsamer Haushaltsaufgaben und Finanzen. Sie richtet sich an Wohngemeinschaften, Familien oder Paare, die ihre Aufgaben, Einkäufe und das Haushaltsbudget effizient und transparent koordinieren möchten.
 Funktionen im Überblick
@@ -11,15 +11,17 @@ Funktionen im Überblick
     Ausgabenprognose (AI): Prognose der nächsten Gesamtsumme basierend auf vergangenen Einkaufslisten.
     Benutzerverwaltung: Registrierung, Login und Punktesystem für erledigte Aufgaben.
 
-Technologie-Stack:
+## Technologie-Stack:
 
     Frontend: React
     Backend: Node.js/Express
     Datenbank: MongoDB
 
-Ziel: Unterstützung bei fairer Aufgabenverteilung, Ausgabenkontrolle und Verbesserung der Zusammenarbeit.
+## Ziel: Unterstützung bei fairer Aufgabenverteilung, Ausgabenkontrolle und Verbesserung der Zusammenarbeit.
 
-Introduction (English)
+---
+
+# Introduction (English)
 
 The Household Management App is a modern web application for organizing and managing shared household tasks and finances. It is designed for shared apartments, families, or couples who want to efficiently and transparently coordinate tasks, shopping, and household budgets.
 Feature Overview
@@ -30,7 +32,7 @@ Feature Overview
     Expense Forecast (AI): Predicts next total sum based on historical shopping lists.
     User Management: Registration, login, and points system for completed tasks.
 
-Tech Stack:
+## Tech Stack:
 
     Frontend: React
     Backend: Node.js/Express
@@ -44,7 +46,7 @@ Voraussetzungen / Requirements
     2FA-App (z.B. 2FAS Auth) / 2FA app (e.g. 2FAS Auth)
     Node.js installiert / Node.js installed
 
-Installation
+## Installation
 
 # Backend
 cd backend
@@ -57,7 +59,7 @@ npm install
 npm install regression
 cd ..
 
-Anwendung starten / Running the Application
+## Anwendung starten / Running the Application
 
     Backend starten / Start Backend:
 
