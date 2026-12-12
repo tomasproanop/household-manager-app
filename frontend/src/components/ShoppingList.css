@@ -1,0 +1,209 @@
+/* Page */
+.shop-page {
+  width: 95%;
+  max-width: 900px;
+  margin: 24px auto 40px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+/* Loader */
+.shop-loader {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Cards */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid #eceff1;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  padding: 16px;
+  margin-bottom: 20px;
+}
+.card-warm {
+  background: #fff8e1;
+  border-color: #ffedb5;
+  align-items: center;
+}
+.card-softgreen {
+  background: #e8f5e9;
+  border-color: #d3efe0;
+}
+.card-title {
+  margin: 0 0 12px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.alert {
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+.alert-error {
+  background: #ffebee;
+  color: #c62828;
+  border: 1px solid #f9c6c0;
+}
+
+.shop-form { display: flex; flex-direction: column; gap: 12px; }
+
+.field { display: flex; flex-direction: column; gap: 6px; }
+
+.label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #374151;
+}
+
+.input {
+  width: 90%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #d5dbe1;
+  font-size: 1rem;
+  transition: border-color .15s, box-shadow .15s;
+  background: #fff;
+}
+.input:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,.16);
+}
+
+.grid2 {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 700px) { .grid2 { grid-template-columns: 1fr; } }
+
+/* Buttons */
+.btn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .15s ease;
+  color: #fff;
+}
+.btn-green { background: #2e7d32; }
+.btn-green:hover { background: #1b5e20; }
+.btn-blue { background: #1976d2; }
+.btn-blue:hover { background: #1565c0; }
+.btn:disabled { opacity: .7; cursor: not-allowed; }
+
+/* Empty state */
+.empty {
+  background: #f8f9fa;
+  border-radius: 10px;
+  text-align: center;
+  color: #6c757d;
+  padding: 18px;
+}
+
+/* Current items */
+.current-list { margin-top: 10px; }
+.section-title { margin: 0 0 8px; font-weight: 700; }
+
+.items { list-style: none; padding: 0; margin: 0 0 12px; }
+.item {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.item-info { flex: 1; }
+.item-name { font-weight: 700; }
+.item-sub { color: #555; }
+.item-total { font-weight: 600; margin-top: 3px; }
+
+.icon-btn {
+  width: 34px; height: 34px;
+  border-radius: 8px;
+  border: 1px solid #ef9a9a;
+  background: #ffebee;
+  color: #c62828;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  transition: background .15s, border-color .15s;
+}
+.icon-btn:hover { background: #ffcdd2; border-color: #ef5350; }
+
+/* Footer row in current list */
+.total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 2px solid #eee;
+  padding-top: 12px;
+}
+.total { font-weight: 800; font-size: 1.1rem; }
+
+/* Latest list */
+.latest-items { 
+    list-style: none; 
+    padding: 0; 
+    margin: 8px 0 10px; 
+}
+.latest-item {
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  display: flex; 
+  justify-content: space-between;
+  align-items: center;
+}
+.latest-item span:first-child {
+  font-weight: 600; 
+}
+.latest-item span:last-child {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  min-width: 100px;
+}
+.latest-total {
+  font-weight: 800; text-align: right; padding-top: 10px;
+  border-top: 2px solid rgba(0,0,0,0.1);
+}
+
+.muted { color: #6b7280; 
+    font-size: 0.95rem; 
+    margin-bottom: 10px; 
+    display: flex;
+    flex-direction: line;
+    justify-content: center;
+    align-items: center
+}
+
+.prediction {
+  text-align: center; padding: 14px 0;
+}
+.prediction-label {
+  font-size: 1rem; margin-bottom: 4px; font-weight: 500;
+}
+.prediction-value {
+  font-size: 1.8rem; font-weight: 800; color: #2e7d32;
+}
+
+.footnote {
+  font-size: 0.9rem; color: #555; padding-top: 10px; border-top: 1px solid rgba(0,0,0,0.1);
+}
+.prediction-empty {
+  text-align: center; padding: 16px 0; color: #374151;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
