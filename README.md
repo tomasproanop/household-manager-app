@@ -17,7 +17,7 @@ Funktionen im Überblick
     Backend: Node.js/Express
     Datenbank: MongoDB
 
-## Ziel: Unterstützung bei fairer Aufgabenverteilung, Ausgabenkontrolle und Verbesserung der Zusammenarbeit.
+Ziel: Unterstützung bei fairer Aufgabenverteilung, Ausgabenkontrolle und Verbesserung der Zusammenarbeit.
 
 ---
 
